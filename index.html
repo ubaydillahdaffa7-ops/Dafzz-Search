@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071b26"><meta name="description" content="Dafzz Search — kumpulan alat web praktis, cepat, dan gratis.">
+<title>Dafzz Search — Web Tools</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<aside class="sidebar">
+<a class="brand" href="#"><span class="brand-mark">D</span><span>DAFZZ<span class="brand-light">SEARCH</span></span></a>
+<nav class="side-nav" aria-label="Navigasi utama">
+<a class="nav-link active" href="#home" data-nav="home"><i class="ico home"></i>Overview</a>
+<a class="nav-link" href="#tools" data-nav="tools"><i class="ico grid"></i>Semua Tools</a>
+<a class="nav-link" href="#scan" data-nav="scan"><i class="ico scan"></i>Quick Scan</a>
+<a class="nav-link" href="#activity" data-nav="activity"><i class="ico clock"></i>Aktivitas</a>
+</nav>
+<div class="sidebar-bottom"><div class="status-dot"></div><span>Semua alat gratis</span><small>Versi 1.0</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="mobile-brand" aria-label="Menu"><span class="brand-mark">D</span> DAFZZ SEARCH</button><div class="crumb">Workspace <span>/</span> <b id="crumbTitle">Overview</b></div><div class="top-actions"><span class="online"><i></i> Sistem siap</span><button class="icon-button" id="themeToggle" aria-label="Ganti tema"><i class="ico sun"></i></button></div></header>
+<section id="home" class="page-section">
+<div class="welcome"><div><p class="eyebrow">WORKSPACE / 01</p><h1>Temukan alat yang<br><em>kamu butuhkan.</em></h1><p class="sub">Kumpulan utilitas praktis untuk aktivitas digital sehari-hari. Ringan, cepat, tanpa akun.</p><a class="primary-btn" href="#tools">Jelajahi tools <span>↗</span></a></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="core"><span>D</span></div><div class="art-label">DAFZZ / TOOLS</div></div></div>
+<div class="stat-grid"><article class="stat-card"><span class="stat-label">TOOLS TERSEDIA</span><strong id="toolCount">18</strong><small>Utilitas berbasis browser</small></article><article class="stat-card"><span class="stat-label">BIAYA AKSES</span><strong>Rp 0</strong><small>Tidak perlu berlangganan</small></article><article class="stat-card"><span class="stat-label">API KEY</span><strong>0</strong><small>Untuk tools lokal</small></article></div>
+<div class="section-heading"><div><p class="eyebrow">PILIHAN / 02</p><h2>Mulai dari sini</h2></div><a href="#tools" class="text-link">Lihat semua <span>→</span></a></div>
+<div class="feature-grid">
+<button class="feature-card feature-blue" data-open="qr"><span class="feature-icon"><i class="ico qr"></i></span><span class="feature-tag">POPULER</span><strong>QR Code Studio</strong><small>Buat QR dari teks atau tautan langsung di perangkat.</small><b>Buka alat <span>↗</span></b></button>
+<button class="feature-card feature-teal" data-open="password"><span class="feature-icon"><i class="ico shield"></i></span><span class="feature-tag">PRIVASI</span><strong>Password Generator</strong><small>Buat kata sandi acak tanpa mengirim data ke server.</small><b>Buka alat <span>↗</span></b></button>
+<button class="feature-card feature-slate" data-open="text"><span class="feature-icon"><i class="ico text"></i></span><span class="feature-tag">PRODUKTIVITAS</span><strong>Text Toolkit</strong><small>Hitung, rapikan, dan ubah format teks dengan cepat.</small><b>Buka alat <span>↗</span></b></button>
+</div>
+</section>
+<section id="scan" class="page-section scan-section">
+<div class="section-heading"><div><p class="eyebrow">CHECKER / 03</p><h2>Quick Scan</h2><p class="sub">Pemeriksaan format dan informasi publik. Bukan pelacak lokasi atau identitas pribadi.</p></div></div>
+<div class="scan-panel"><div class="scan-tabs"><button class="tab active" data-scan="url">URL</button><button class="tab" data-scan="email">Email</button><button class="tab" data-scan="phone">Nomor</button></div><label for="scanInput" id="scanLabel">Masukkan alamat website</label><div class="input-row"><input id="scanInput" placeholder="https://contoh.com" autocomplete="off"><button id="scanBtn" class="primary-btn">Periksa <span>→</span></button></div><div id="scanResult" class="result-box" aria-live="polite">Hasil pemeriksaan akan muncul di sini.</div><p class="fineprint">Pemeriksaan dasar dilakukan di browser. Tidak mengakses akun, pesan, lokasi, atau data privat orang lain.</p></div>
+</section>
+<section id="tools" class="page-section tools-section">
+<div class="section-heading"><div><p class="eyebrow">LIBRARY / 04</p><h2>Semua tools</h2><p class="sub">Pilih alat, lalu gunakan langsung tanpa API key.</p></div></div>
+<div class="tool-controls"><div class="searchbox"><i class="ico search"></i><input id="toolSearch" placeholder="Cari tools..." aria-label="Cari tools"></div><div class="filters" id="filters"><button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="generator">Generator</button><button class="filter" data-filter="text">Teks</button><button class="filter" data-filter="developer">Developer</button><button class="filter" data-filter="utility">Utilitas</button></div></div>
+<div class="tool-grid" id="toolGrid">
+<button class="tool-card" data-tool="qr" data-category="generator"><span class="tool-icon"><i class="ico qr"></i></span><span class="tool-type">GENERATOR</span><strong>QR Code Generator</strong><small>Buat QR dari teks dan URL.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="password" data-category="generator"><span class="tool-icon"><i class="ico shield"></i></span><span class="tool-type">GENERATOR</span><strong>Password Generator</strong><small>Hasilkan password acak.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="uuid" data-category="developer"><span class="tool-icon"><i class="ico code"></i></span><span class="tool-type">DEVELOPER</span><strong>UUID Generator</strong><small>Buat ID unik di perangkat.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="text" data-category="text"><span class="tool-icon"><i class="ico text"></i></span><span class="tool-type">TEKS</span><strong>Text Analyzer</strong><small>Hitung kata, karakter, dan baris.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="case" data-category="text"><span class="tool-icon"><i class="ico type"></i></span><span class="tool-type">TEKS</span><strong>Case Converter</strong><small>Ubah kapitalisasi teks.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="base64" data-category="developer"><span class="tool-icon"><i class="ico code"></i></span><span class="tool-type">DEVELOPER</span><strong>Base64 Encoder</strong><small>Encode dan decode Base64.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="url" data-category="developer"><span class="tool-icon"><i class="ico link"></i></span><span class="tool-type">DEVELOPER</span><strong>URL Encoder</strong><small>Encode dan decode komponen URL.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="json" data-category="developer"><span class="tool-icon"><i class="ico braces"></i></span><span class="tool-type">DEVELOPER</span><strong>JSON Formatter</strong><small>Rapikan dan validasi JSON.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="color" data-category="utility"><span class="tool-icon"><i class="ico palette"></i></span><span class="tool-type">UTILITAS</span><strong>Color Converter</strong><small>HEX ke RGB dan sebaliknya.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="timestamp" data-category="utility"><span class="tool-icon"><i class="ico clock"></i></span><span class="tool-type">UTILITAS</span><strong>Unix Timestamp</strong><small>Konversi waktu Unix.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="lorem" data-category="generator"><span class="tool-icon"><i class="ico text"></i></span><span class="tool-type">GENERATOR</span><strong>Lorem Ipsum</strong><small>Buat teks dummy.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="counter" data-category="text"><span class="tool-icon"><i class="ico list"></i></span><span class="tool-type">TEKS</span><strong>Line Counter</strong><small>Hitung jumlah baris teks.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="hash" data-category="developer"><span class="tool-icon"><i class="ico shield"></i></span><span class="tool-type">DEVELOPER</span><strong>SHA-256 Hash</strong><small>Hash teks dengan Web Crypto.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="bmi" data-category="utility"><span class="tool-icon"><i class="ico chart"></i></span><span class="tool-type">UTILITAS</span><strong>BMI Calculator</strong><small>Kalkulator indeks massa tubuh.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="date" data-category="utility"><span class="tool-icon"><i class="ico calendar"></i></span><span class="tool-type">UTILITAS</span><strong>Date Difference</strong><small>Hitung selisih dua tanggal.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="percentage" data-category="utility"><span class="tool-icon"><i class="ico percent"></i></span><span class="tool-type">UTILITAS</span><strong>Percentage Tool</strong><small>Hitung persentase angka.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="binary" data-category="developer"><span class="tool-icon"><i class="ico code"></i></span><span class="tool-type">DEVELOPER</span><strong>Binary Converter</strong><small>Teks ke binary dan sebaliknya.</small><span class="card-arrow">↗</span></button>
+<button class="tool-card" data-tool="urlcheck" data-category="utility"><span class="tool-icon"><i class="ico scan"></i></span><span class="tool-type">UTILITAS</span><strong>URL Inspector</strong><small>Lihat komponen alamat URL.</small><span class="card-arrow">↗</span></button>
+</div>
+</section>
+<section id="activity" class="page-section activity-section"><div class="section-heading"><div><p class="eyebrow">RECENT / 05</p><h2>Aktivitas lokal</h2><p class="sub">Riwayat penggunaan disimpan di browser ini saja.</p></div><button class="text-link" id="clearHistory">Hapus riwayat</button></div><div id="historyList" class="history-list"><p class="empty-state">Belum ada aktivitas. Coba salah satu tools di atas.</p></div></section>
+<footer><span>DAFZZ SEARCH</span><span>Dirancang untuk penggunaan yang cepat dan sederhana.</span></footer>
+</main>
+<nav class="bottom-nav" aria-label="Navigasi mobile"><a href="#home" class="active" data-nav="home"><i class="ico home"></i><span>Home</span></a><a href="#tools" data-nav="tools"><i class="ico grid"></i><span>Tools</span></a><a href="#scan" data-nav="scan"><i class="ico scan"></i><span>Scan</span></a><a href="#activity" data-nav="activity"><i class="ico clock"></i><span>Aktivitas</span></a></nav>
+<div class="modal" id="toolModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><div><p class="eyebrow" id="modalType">TOOL</p><h2 id="modalTitle">Tool</h2></div><button class="icon-button close-modal" data-close aria-label="Tutup">×</button></div><div id="toolBody"></div></section></div>
+<script src="qr.js"></script><script src="app.js"></script>
+</body></html>
