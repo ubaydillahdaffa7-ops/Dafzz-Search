@@ -20,3 +20,31 @@
 
 /* Welcome is intentionally uncluttered until the user opens a section */
 .welcome-mode .sidebar{display:none}.welcome-mode .main{margin-left:auto;margin-right:auto;max-width:1320px}.welcome-mode .bottom-nav{display:none!important}
+
+/* Readability and compact line icons */
+:root{--text:#dce8eb;--muted:#9bb0b8}
+body{color:#dce8eb}
+h1,h2,h3,.welcome h1,.section-heading h2,.scan-menu-card strong,.tool-card strong,.feature-card strong{color:#dce8eb}
+.sub,.scan-menu-card small,.tool-card small,.feature-card small,.fineprint{color:#9bb0b8}
+.eyebrow,.tool-type,.feature-tag{color:#83c5cd}
+.ico{width:14px;height:14px;transform:scale(.82);transform-origin:center}
+.feature-icon,.menu-icon{width:36px;height:36px;border-radius:10px}
+.tool-icon{width:30px;height:30px;border-radius:9px}
+.nav-link{gap:10px}
+.scan-menu-card{min-height:190px}
+.scan-menu-card strong{font-size:15px}
+.scan-menu-card small{line-height:1.65}
+.scan-panel label,.field label{color:#c0d1d5}
+.result-box,.output{color:#c0d1d5}
+button:disabled{opacity:.65;cursor:wait}
+@media(max-width:760px){.ico{transform:scale(.78)}.feature-icon,.menu-icon{width:34px;height:34px}.tool-icon{width:28px;height:28px}.scan-menu-card{min-height:164px}}
+body.light{--bg:#edf4f5;--panel:#ffffff;--panel2:#f5fafb;--line:rgba(28,69,82,.16);--text:#17313a;--muted:#59727b;color:#17313a}
+body.light .topbar{background:rgba(237,244,245,.9)}
+body.light .sidebar{background:rgba(245,250,251,.95)}
+body.light .nav-link{color:#59727b}
+body.light .nav-link.active{color:#174d5a}
+body.light .scan-panel,body.light .tool-card,body.light .scan-menu-card,body.light .history-list{background:#fff;color:#17313a}
+body.light .welcome h1,body.light .section-heading h2,body.light .scan-menu-card strong,body.light .tool-card strong{color:#17313a}
+body.light .sub,body.light .scan-menu-card small,body.light .tool-card small{color:#59727b}
+body.light .result-box,body.light .output{background:#f4f8f9;color:#23434d}
+body.light .input-row input,body.light .field input,body.light .field textarea,body.light .field select{background:#f8fbfc;color:#17313a}
